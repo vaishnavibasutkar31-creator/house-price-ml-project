@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price AI</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            margin: 0;
+        }
+
+        .container {
+            width: 40%;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #667eea;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏠 House Price Predictor</h1>
+
+    <form action="/predict" method="post">
+
+        <input name="area" placeholder="Area (sqft)" required>
+        <input name="bedrooms" placeholder="Bedrooms" required>
+        <input name="bathrooms" placeholder="Bathrooms" required>
+        <input name="age" placeholder="Age of House" required>
+
+        <select name="location">
+            <option>City Center</option>
+            <option>Suburb</option>
+            <option>Rural</option>
+        </select>
+
+        <select name="property_type">
+            <option>House</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+        </select>
+
+        <button type="submit">Predict Price</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
